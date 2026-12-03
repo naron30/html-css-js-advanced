@@ -1,0 +1,52 @@
+body {
+    background: #080816;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Button */
+#b1 {
+    padding: 15px 45px;
+    background: linear-gradient(135deg, #8a2be2, #00d4ff);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #8a2be2;
+    transition: 0.3s;
+}
+
+#b1:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 35px #00d4ff;
+}
+
+/* Circle */
+#circle {
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle at 30% 30%, #00ffff, #6a00ff);
+    border-radius: 50%;
+    display: none;
+    box-shadow: 
+        0 0 20px #00ffff,
+        0 0 50px #6a00ff;
+    animation: appear 0.6s ease-out;
+}
+
+@keyframes appear {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

@@ -1,0 +1,11 @@
+var btn1 = document.getElementById("btn1");
+var circle = document.getElementById("circle");
+
+
+btn1.onclick = function()
+{
+    circle.style.display='block';
+}
+
+
+
