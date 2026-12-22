@@ -4,9 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>lesson33</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+
+    <form action="" onsubmit="return validation();" method="post">
+        <div>
+        <label for="name">name</label>
+        <input type="text" id="name">
+        <span id="name_error">enter a valid name</span>
+        </div>
+        <br>
+
+            <div>
+        <label for="age">age</label>
+        <input type="text" id="age">
+        <span id="age_error">enter a valid age</span>
+        </div>
+        <br>
+
+        <div>
+            <label for="city">city</label>
+            <select name="city" id="city">
+            <option value="" selected></option>
+            <option value="prishtin" >prishtin</option>
+            <option value="gjakov" >gjakov</option>
+            <option value="prizren" >prizren</option>
+            </select>
+            <span id="city_error" >select a city </span>
+        </div>
+
+        <br>
+
+        <button type="submit" name="submit">validet</button>
+
+
+        
+    </form>
+
+
 
 
 
